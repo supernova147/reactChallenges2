@@ -11,3 +11,73 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Nav */
+.nav {
+  position: sticky; top: 0; 
+  display: flex; align-items: center; gap: .75rem;
+  padding: .75rem 1rem;
+  background: #fff; 
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.nav-title { 
+  margin-right: auto; 
+  font-weight: 600; 
+  letter-spacing: .025rem; 
+}
+
+.nav a {
+  text-decoration: none; color: inherit;
+  padding: .35rem .6rem; border-radius: 999px;
+}
+
+.nav a.active {
+  outline: 1px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Movies */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;   
+  object-fit: cover;
+}
+
+.content { 
+  padding: .6rem .7rem; 
+  font-size: .95rem; 
+  color: #555; 
+}
+
+.title { 
+  font-weight: 600; 
+  color: inherit; 
+}
+
+.muted { 
+  color: #6b7280; 
+  font-size: .85rem; 
+}
+
+.todo-item.done { opacity: .7; 
+  text-decoration: line-through; 
+}
+
+textarea { 
+  width: 100%; 
+}
